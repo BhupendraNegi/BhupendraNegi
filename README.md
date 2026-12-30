@@ -38,17 +38,20 @@ Outside of work, I build tools for problems I keep running into and occasionally
 
 ## 🛠️ Tech Stack
 
-| Area | Technologies |
-| --- | --- |
-| **Backend** | `Ruby` `Rails` `Solid Queue` |
-| **Frontend** | `React` `TypeScript` `JavaScript` `Next.js` |
-| **Data & Search** | `PostgreSQL` `Oracle` `Redis` `Meilisearch` |
-| **Infrastructure & CI** | `Docker` `Kamal` `GitHub Actions` `Git` |
-| **Testing** | `RSpec` `Playwright` |
-| **AI & Integrations** | `MCP` `ChatGPT` `Codex` `Claude Code` |
+<div align="center">
+
+![Ruby](https://img.shields.io/badge/Ruby-CC342D?style=for-the-badge&logo=ruby&logoColor=white)
+![Rails](https://img.shields.io/badge/Rails-D30001?style=for-the-badge&logo=rubyonrails&logoColor=white)
+![React](https://img.shields.io/badge/React-61DAFB?style=for-the-badge&logo=react&logoColor=black)
+![TypeScript](https://img.shields.io/badge/TypeScript-3178C6?style=for-the-badge&logo=typescript&logoColor=white)
+![JavaScript](https://img.shields.io/badge/JavaScript-F7DF1E?style=for-the-badge&logo=javascript&logoColor=black)
+![PostgreSQL](https://img.shields.io/badge/PostgreSQL-4169E1?style=for-the-badge&logo=postgresql&logoColor=white)
+![Docker](https://img.shields.io/badge/Docker-2496ED?style=for-the-badge&logo=docker&logoColor=white)
+![Git](https://img.shields.io/badge/Git-F05032?style=for-the-badge&logo=git&logoColor=white)
+
+</div>
 
 ## ✍️ Writing
-
 - [Ruby on Rails vs Node.js vs Go](https://bhupendranegi.github.io/Rails-vs-Node-vs-Go/)
 - [React Context vs Redux vs Zustand](https://bhupendranegi.github.io/React-Context-vs-Redux-vs-Zustand/)
 - [Deploying Rails With Kamal 2.0](https://bhupendranegi.github.io/Deploying-Rails-With-Kamal-2/)
